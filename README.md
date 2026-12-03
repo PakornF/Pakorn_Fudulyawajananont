@@ -74,4 +74,3 @@ The tests cover:
 ## Notes
 
 - TypeScript is pinned to version 5 for compatibility with `ts-jest`.
-- `self_introduction.MOV` is stored with Git LFS. To download it with the clone, install [Git LFS](https://git-lfs.com/) first, or view it directly on GitHub.
