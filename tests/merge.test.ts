@@ -53,6 +53,41 @@ describe('merge', () => {
         }
         return arr;
     };
-  });
 
+    const descending = (n: number): number[] => {
+        const asc = ascending(n);
+        const desc: number[] = [];
+
+        for (let x = asc.length - 1; x >= 0; x--)
+        {
+            desc.push(asc[x]);
+        }
+
+        return desc;
+    };
+
+    const counts = (arr: number[]) => {
+        const m = new Map<number, number>();
+        for (const v of arr)
+        {
+            m.set(v, (m.get(v) ?? 0) + 1);
+        }
+        return m;
+    };
+
+    for (let run = 0; run < 200; run++)
+    {
+        const c1 = ascending(Math.floor(Math.random() * 20));
+        const c2 = ascending(Math.floor(Math.random() * 20));
+        const c3 = descending(Math.floor(Math.random() * 20));
+        const result = merge(c1, c2, c3);
+
+        expect(result.length).toBe(c1.length + c2.length + c3.length);
+        for (let x = 1; x < result.length; x++)
+        {
+            expect(result[x - 1]).toBeLessThanOrEqual(result[x]);
+        }
+        expect(counts(result)).toEqual(counts([...c1, ...c2, ...c3]));
+    }
+  });
 })
