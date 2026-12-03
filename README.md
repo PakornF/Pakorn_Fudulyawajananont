@@ -43,7 +43,6 @@ npm start
 
 This compiles the TypeScript into `dist/` and runs the demo.
 
-Expected output:
 ```
 The demo merges `[0, 3, 5, 9]`, `[1, 2, 8, 10]` and `[11, 7, 4, 0]`.
 Expected output:
