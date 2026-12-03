@@ -1,0 +1,30 @@
+{
+  "name": "pakorn_fudulyawajananont",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "npm run build && node dist/index.js",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PakornF/Pakorn_Fudulyawajananont.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/PakornF/Pakorn_Fudulyawajananont/issues"
+  },
+  "homepage": "https://github.com/PakornF/Pakorn_Fudulyawajananont#readme",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.11",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15",
+    "typescript": "^7.0.2"
+  }
+}
